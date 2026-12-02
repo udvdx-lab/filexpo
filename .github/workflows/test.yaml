@@ -13,7 +13,7 @@ jobs:
         run: |
           mkdir -p downloads
           curl -L --fail --retry 3 \
-            "https://dlthisvid.com/f?u=aHR0cHM6Ly90aGlzdmlkLmNvbS9nZXRfZmlsZS81LzgzN2Y1MmIzNGUwM2JkNjcxYmM3ODI4ZGQ2MGQ4ODljLzEzOTI0MDAwLzEzOTI0MDk4LzEzOTI0MDk4Lm1wNC8_di1hY2N0b2tlbj1NVEUyTjN3Mk5UZzBOakkzZkRCOFpEaGlZamhrTnpRMllqUXpPREkzTXpZMFpXVTBZVGRpTnpSa056QmlNbVlmNTBiM2QzM2ZmNzQxODM3&e=1796230971&b=260591350&s=2neSYU68qM3TrqDpz5_fG9I4u7OjrkfuL4s7DGLnvHA&n=China-Ditch-Toilet---video-2-HQ.mp4" \
+            "https://ip409015579.ahcdn.com/key=qGVSEXOZIzn1u5iQVzMSHg,s=,end=1796231119/state=axBBgMf3/buffer=179345:709460,1846.0/speed=35869/reftag=0385912901/29/97/4/475704364/jupiter.thisvid.com/13932000/13932684/13932684_240p.mp4" \
             -o downloads/file.enc.ku
 
       - name: Upload as Artifact
