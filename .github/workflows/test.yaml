@@ -1,0 +1,26 @@
+
+name: Download File and Export Artifact
+
+on:
+  workflow_dispatch:
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download file
+        run: |
+          mkdir -p downloads
+          curl -L --fail --retry 3 \
+            "https://dlthisvid.com/f?u=aHR0cHM6Ly90aGlzdmlkLmNvbS9nZXRfZmlsZS81LzgzN2Y1MmIzNGUwM2JkNjcxYmM3ODI4ZGQ2MGQ4ODljLzEzOTI0MDAwLzEzOTI0MDk4LzEzOTI0MDk4Lm1wNC8_di1hY2N0b2tlbj1NVEUyTjN3Mk5UZzBOakkzZkRCOFpEaGlZamhrTnpRMllqUXpPREkzTXpZMFpXVTBZVGRpTnpSa056QmlNbVlmNTBiM2QzM2ZmNzQxODM3&e=1796229400&b=260591350&s=A0y15ACdxYamay5gLINjj5bbNp2o0eBqdwe5Sd0sAqg&n=China-Ditch-Toilet---video-2-HQ.mp4" \
+            -o downloads/file.zip
+
+      - name: Upload as Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: downloaded-file
+          path: downloads/file.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
